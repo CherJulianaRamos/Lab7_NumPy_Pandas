@@ -1,0 +1,61 @@
+EXERCISE 3: STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+
+Selected Features: 5
+Bootstrap Repetitions: 200
+Random Seed: 263610
+
+STRATEGIES:
+1. Available-case analysis
+2. Median imputation using full-dataset medians
+
+FEATURE COMPARISON:
+
+Feature: 1
+Available-case mean difference: -0.846407
+Median-imputation mean difference: -0.818974
+Available-case rank: 3
+Median-imputation rank: 3
+Direction changed: False
+Ranking changed: False
+
+Feature: 139
+Available-case mean difference: -5.035858
+Median-imputation mean difference: -4.293817
+Available-case rank: 2
+Median-imputation rank: 2
+Direction changed: False
+Ranking changed: False
+
+Feature: 440
+Available-case mean difference: -0.186050
+Median-imputation mean difference: -0.179375
+Available-case rank: 4
+Median-imputation rank: 4
+Direction changed: False
+Ranking changed: False
+
+Feature: 441
+Available-case mean difference: 0.024594
+Median-imputation mean difference: 0.024589
+Available-case rank: 5
+Median-imputation rank: 5
+Direction changed: False
+Ranking changed: False
+
+Feature: 468
+Available-case mean difference: -51.267484
+Median-imputation mean difference: -50.897863
+Available-case rank: 1
+Median-imputation rank: 1
+Direction changed: False
+Ranking changed: False
+
+SUMMARY:
+Largest Change in Mean Difference: 0.742040
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+Reproducibility Verified: True
+
+INTERPRETATION:
+The comparison evaluates whether the observed differences between Pass and Fail groups remain stable under two data preparation strategies.
+Changes in mean differences, confidence intervals, or feature rankings indicate sensitivity to the selected preparation method.
